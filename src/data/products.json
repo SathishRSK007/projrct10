@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Jersy", "price": 29.99, "image": "https://tiimg.tistatic.com/fp/1/002/816/sports-kit-430.jpg", "category": "Sports" },
+  { "id": 2, "name": "Cricket", "price": 49.99, "image": "https://tiimg.tistatic.com/fp/1/008/300/light-weight-2-3-feet-cricket-bats-for-playing-use-705.jpg", "category": "Sports" },
+  { "id": 3, "name": "Greens", "price": 19.99, "image": "https://cdn.britannica.com/17/196817-050-6A15DAC3/vegetables.jpg?w=300", "category": "Vegetables" }
+]
